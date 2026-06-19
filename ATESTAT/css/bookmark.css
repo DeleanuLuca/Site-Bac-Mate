@@ -1,0 +1,30 @@
+.bookmark-button {
+  margin-top: 0.5em;
+  padding: 20px 10px 0px 10px;
+  background: #fbfbfb;
+  border: none;
+  cursor: pointer;
+}
+.bookmarked {
+  background: #fbfbfb !important;
+}
+
+#bookmark-list button{
+  font-weight:900;
+  font-size: 1.2em;
+  padding: 0px 10px;
+  border:3px solid #030303 ;
+
+  background-color: #fbfbfb;
+  color:#f7451c;
+}
+#bookmark-list button:hover{
+  background-color: #f7451c;
+  color:#fbfbfb;
+}
+#bookmark-list li {
+  font-size: 0.82em;
+  margin:0.45em;
+  margin-left: 5%; 
+}
+  

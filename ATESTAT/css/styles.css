@@ -1,0 +1,175 @@
+/* 
+    https://imagecolorpicker.com
+    verde = #009542
+    galben = #fec000
+    rosu = #f7451c
+    albastru = #529bd1
+    albul nostru = #fbfbfb(albul imaginii=#ffffff)
+
+    MathML new:https://www.w3.org/TR/MathML
+*/
+
+*{
+    position: relative;
+}
+
+.playwrite-de-grund-fun-font {
+  font-family: "Playwrite DE Grund", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    background-color: #fbfbfb;
+}
+
+.top-section {
+    display: flex;
+    justify-content: left;
+}
+
+img.logo-img {
+    width: 250px;
+    height: 250px;
+    margin: 15px 25px 0px 25px;
+    float: left;
+}
+
+.top-text {
+    float: left;
+    margin-top: 15px;
+    color:#030303;
+}
+
+.top-text h1{
+    font-size: 6em;
+}
+
+.top-text a{
+    text-decoration: none;
+    color:#f7451c
+}
+
+nav.nav-menu {
+    display: flex;
+    justify-content: center;
+    background-color: #009542;
+}
+
+div.link-style {
+    padding: 25px 5px;
+}
+
+
+a.menu-link{
+    padding: 10px;
+    margin: 16px 35px 16px 35px;
+    font-size: 1.8em;
+    color: #fbfbfb;
+    border-color:#030303;
+    border-radius: 7px;
+    text-decoration:solid;
+    /*text-transform: uppercase;*/
+}
+
+a.menu-link:hover, a.menu-link:active, a.active-link{
+    background-color: #fbfbfb;
+    color: #030303;
+}
+
+#chapters li{
+    font-size: .82em;
+    margin: 0.45em;
+    margin-left: 5%;
+}
+
+#main-content{
+    margin-top: 18px;
+    font-size: 2.7em;
+}
+
+#footer{
+    background-color: #009542;
+    color: #030303;
+    margin-top: 45px;
+    padding: 8px 7px 6px;
+    font-size: 1.15em;
+}
+
+h1.big-title{
+    text-align: center;
+    font-size: 1.7em;
+    margin-top: 3%;
+    margin-bottom: 4%;
+}
+h2.small-title{
+    margin: 3% 0% 3% 0%;
+    font-size: 1em;
+}
+h2.content-title{
+    font-size: 1.2em;
+}
+
+@font-face{
+    font-family: 'Crimson';
+    src: url(../fonts/crimson/Crimson-Semibold.otf);
+}
+
+.math{
+    font-family:'Crimson';
+    font-size: 0.72em;
+    margin: 2%;
+}
+
+ol.proplist{
+    line-height: 180%;
+}
+
+.outer{
+    margin:2em;
+    text-align:center;
+}
+.inner{
+    font-size:1em;
+    display:inline-block;
+    margin: 1em;
+}
+
+
+@media (min-width: 1200px){
+    a.menu-link{
+        font-size: 1.7em;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199px){
+    a.menu-link{
+        font-size: 1.4em;
+    }
+
+    .top-text h1{
+        font-size: 5.4em;
+    }
+
+    img.logo-img {
+        width: 230px;
+        height: 230px;
+        margin: 0px 12px 0px 0px;
+      }
+}
+
+@media (min-width: 768px) and (max-width: 991px){
+    a.menu-link{
+        font-size: 1.4em;
+    }
+    .top-text{
+        margin: 5% 5% 5% 5%;
+    }
+    .top-text h1{
+        font-size: 4.5em;
+    }
+    img.logo-img {
+        margin: 10%;
+      }
+}

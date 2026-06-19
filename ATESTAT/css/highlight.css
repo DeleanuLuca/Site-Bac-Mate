@@ -1,0 +1,49 @@
+.highlighted {
+    background-color: yellow;
+}
+
+#toggle-highlight-mode, #remove-all {
+    margin: 1em;
+    padding: 0.5em 1em;
+    background: #529bd1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size:1.4em;
+  }
+#toggle-highlight-mode:hover, #remove-all:hover {
+    background: #007bff;
+}
+#color-picker{
+    margin:1em;
+}
+  
+.color-option {
+    margin: 5px;
+    padding: 0.5em;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+.color-option.selected {
+    border-color: black;
+}
+
+/*#remove-all {
+    position: fixed;
+    right: 40px;
+    top: 40px;
+}
+#toggle-highlight-mode {
+    position: fixed;
+    right: 40px;
+    bottom: 80px;
+}
+#color-picker {
+    position: fixed;
+    right:40px;
+    bottom: 140px;
+}*/

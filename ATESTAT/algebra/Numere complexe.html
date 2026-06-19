@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Matematica pentru liceu</title>
+    <link rel="icon" type="image/x-icon" href="../images/math_logo.ico">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/highlight.css">
+    <link rel="stylesheet" href="../css/bookmark.css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body class=playwrite-de-grund-fun-font>
+
+    <header>
+        <div class="top-section">
+            <a href="../utile/Acasa.html"><img class="logo-img img-responsive" src="../images/logomath.png" alt="LOGO" width="250"></a>
+            <div class="top-text">
+                <a href="../utile/Acasa.html">
+                    <h1><strong><i>MATEMATIC&#258;</i></strong></h1>
+                    <h1><strong><i>PENTRU LICEU</i></strong></h1>
+                </a>
+                <h3 id="quote">Citat</h3>
+            </div>
+        </div>
+    
+        <nav class="nav-menu">
+            <div class="link-style"><a href="../utile/Acasa.html" class="menu-link">Acas&#259;</a></div>
+            <div class="link-style"><a href="../utile/Marcaje.html" class="menu-link">Marcaje</a></div>
+            <div class="link-style"><a href="../algebra/Algebra.html" class="menu-link active-link">Algebr&#259;</a></div>
+            <div class="link-style"><a href="../geometrie/Geometrie.html" class="menu-link">Geometrie</a></div>
+            <div class="link-style"><a href="../analiza/Analiza.html" class="menu-link">Analiz&#259; matematic&#259;</a></div>
+            <div class="link-style"><a href="../utile/Resurse.html" class="menu-link">Resurse</a></div>
+        </nav>
+    </header>
+
+    <button id="remove-all">&#206;nl&#259;tur&#259; eviden&#355;ierile</button>
+    <button id="toggle-highlight-mode">Eviden&#355;iator: OFF</button>
+
+    <div id="color-picker" style="display:none; margin-top: 10px;">
+    <button class="color-option" data-color="yellow" style="background: yellow;"></button>
+    <button class="color-option" data-color="lightgreen" style="background: lightgreen;"></button>
+    <button class="color-option" data-color="lightpink" style="background: lightpink;"></button>
+    <button class="color-option" data-color="lightskyblue" style="background: lightskyblue;"></button>
+    <button class="color-option" data-color="orange" style="background: orange;"></button>
+    </div>
+
+    <div id="main-content">
+        <div class="container">
+            <div class="row">
+                <section>
+                    <h1 class="big-title">Numere complexe</h1>
+
+                    <section class="bookmarkable" id="Multimea numerelor complexe">
+                        <h2 class="small-title">Mul&#355;imea numerelor complexe
+                            <button class="bookmark-button"><img class="img-responsive" src="../images/bookmark_inactive.png" alt="Inactive Bookmark" width="49"></button>
+                        </h2>
+                        <div class="math">
+                            <p>
+                                <span>Mul&#355;imea numerelor complexe este \(\mathbb{C} = \{ a + bi| a,b \in {\mathbb{R}},i^2 =  - 1\}\).</span>
+                            </p>
+                            <p>
+                                <span>Dac&#259; \(z = a + bi \in \mathbb{C}\), atunci <i>partea real&#259;</i> a lui \(z\) este \(Re(z) = a\)
+                                , iar <i>partea imaginar&#259;</i> este \(Im(z) = b\).</span>
+                            </p>
+                            <p>
+                                <span>Dou&#259; numere complexe \(z_1 = a_1 + b_1{i}\) &#351;i \(z_2 = a_2 + b_2{i}\) sunt egale dac&#259; &#351;i numai dac&#259; 
+                                \(a_1 = a_2\) &#351;i \(b_1 = b_2\).</span>
+                            </p>
+                            <p>
+                                <span>Dac&#259; &#238;ntr-un plan \(\mathscr{P} \)  alegem un sistem cartezian ortogonal, atunci putem defini o func&#355;ie pe \(\mathbb{C}\)
+                                cu valori &#238;n \(\mathscr{P} \), care asociaz&#259; oric&#259;rui num&#259;r \(z = a + bi \in \mathbb{C}\)
+                                punctul \(M\) de coordonate \((a,b)\). Aceast&#259; func&#355;ie este bijectiv&#259;. </span>
+                                <span>Punctul \(M(a,b)\) se nume&#351;te <i>imaginea</i> lui \(z\), iar \(z\) se nume&#351;te <i>afixul</i> lui \(M\).</span>
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="bookmarkable" id="Puterile numarului i">
+                        <h2 class="small-title">Puterile num&#259;rului \(i\)
+                            <button class="bookmark-button"><img class="img-responsive" src="../images/bookmark_inactive.png" alt="Inactive Bookmark" width="49"></button>
+                        </h2>
+                        <div class="math">
+                            <p>
+                                <span>\(i^{4k} = 1, i^{4k+1} = i, i^{4k+2} = -1, i^{4k+3} = -i, \forall k \in \mathbb{Z}\)</span>
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="bookmarkable" id="Conjugatul unui numar complex">
+                        <h2 class="small-title">Conjugatul unui num&#259;r complex
+                            <button class="bookmark-button"><img class="img-responsive" src="../images/bookmark_inactive.png" alt="Inactive Bookmark" width="49"></button>
+                        </h2>
+                        <div class="math">
+                            <p>
+                                <span>Fie \(z = a+bi \in \mathbb{C}\) un num&#259;r compex.  Num&#259;rul \(\overline{z} = \overline{a + bi} = a-bi \in \mathbb{C}\) se se nume&#351;te
+                                <i>conjugatul num&#259;rului complex \(z\)</i>.</span>
+                            </p>
+                            <p>
+                                <b><i>Propiet&#259;&#355;i:</i></b>
+                                <ol class="proplist">
+                                    <li><span>\(z \in \mathbb{R} \iff z = \overline{z}\);</span></li>
+                                    <li><span>\(z \in i\mathbb{R} \iff - z = \overline{z}\);</span></li>
+                                    <li><span>\(z \cdot \overline{z} = a^2 + b^2 = |z|,  \forall z \in \mathbb{C}\);</span></li>
+                                    <li><span>\(\overline{z_1 + z_2} = \overline{z_1} + \overline{z_2},  \forall z_1, z_2 \in \mathbb{C}\);</span></li>
+                                    <li><span>\(\overline{z_1 \cdot z_2} = \overline{z_1} \cdot \overline{z_2},  \forall z_1, z_2 \in \mathbb{C}\);</span></li>
+                                    <li><span>\(\overline{(\frac{z_1}{z_2})} =\frac{\overline{z_1}}{\overline{z_2}},  \forall z_1, z_2 \in \mathbb{C},z_2 \neq 0\)</span></li>
+                                </ol>
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="bookmarkable" id="Modulul unui numar complex">
+                        <h2 class="small-title">Modulul unui num&#259;r complex
+                            <button class="bookmark-button"><img class="img-responsive" src="../images/bookmark_inactive.png" alt="Inactive Bookmark" width="49"></button>
+                        </h2>
+                        <div class="math">
+                            <p>
+                                <span>Num&#259;rul real pozitiv, notat \(|z|\), definit prin \(|z| = \sqrt{a^2+b^2}\)  se nume&#351;te 
+                                <i>modulul num&#259;rului complex \(z = a + bi, a,b \in \mathbb{R}\)</i> .</span>
+                            </p>
+                            <p>
+                                <b><i>Propiet&#259;&#355;i:</i></b>
+                                <ol class="proplist">
+                                    <li><span>\(|z| \geq 0, \forall z \in \mathbb{C}\)</span></li>
+                                    <li><span>\(|z| = 0 \iff z = 0\)</span></li>
+                                    <li><span>\(|z| = |\overline{z}|,  \forall z \in \mathbb{C}\)</span></li>
+                                    <li><span>\(|z_1 \cdot z_2| = |z_1| \cdot |z_2|,  \forall z_1, z_2 \in \mathbb{C}\)</span></li>
+                                    <li><span>\(|\frac{z_1}{z_2}| =\frac{|z_1|}{|z_2|},  \forall z_1, z_2 \in \mathbb{C},z_2 \neq 0 \)</span></li>
+                                    <li><span>\(|z_1 + z_2| \leq |z_1| + |z_2|,  \forall z_1, z_2 \in \mathbb{C}\)</span></li>
+                                </ol>
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="bookmarkable" id="Forma trigonometrica">
+                        <h2 class="small-title">Forma trigonometric&#259; a unui num&#259;r complex
+                            <button class="bookmark-button"><img class="img-responsive" src="../images/bookmark_inactive.png" alt="Inactive Bookmark" width="49"></button>
+                        </h2>
+                        <div class="math">
+                            <p>
+                                <span><i>Observa&#355;ie:</i>   Fie \(z \in \mathbb{C}\) un num&#259;r complex. <i>Forma algebric&#259; a lui \(z\)</i> este 
+                                \(z = a + bi, a,b \in \mathbb{R}, i^2 = -1 \).</span>
+                            </p>
+                            <p>
+                                <span>Orice num&#259;r complex \(z = a + bi\) se poate scrie sub forma trigonometric&#259;:</span>
+                                <div>\[z = r(\cos(\varphi) + i\sin{\varphi}),\]</div><span> unde \(r\) este modulul lui \(z\), iar unghiul \(\varphi \in {[0,2\pi)}\) este <i>argumentul redus</i>.</span>
+                            </p>
+                        </div>
+                    </section>
+
+                    <section class="bookmarkable" id="Operatii cu numere complexe">
+                        <h2 class="small-title">Operatii algebrice cu numere complexe
+                            <button class="bookmark-button"><img class="img-responsive" src="../images/bookmark_inactive.png" alt="Inactive Bookmark" width="49"></button>
+                        </h2>
+                        <div class="math">
+                            <p>
+
+                            </p>
+                        </div>
+                    </section>
+                </section>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="row">
+                <p style="font-size:1.2em">Lucrare pentru atestarea competen&#355;elor profesionale</p>
+                <p>Liceul Teoretic de Informatică „Grigore  Moisil” Iaşi</p>
+                <p>Anul 2024-2025</p> 
+                <p>Elev: Deleanu Luca Clasa a XII-a C</p>
+                <p>Profesori coordonatori: Iuscinschi Simona, Ivasc Cornelia </p>
+            </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+<script type="text/javascript" src="../js/highlighter.js"></script>
+<script type="text/javascript" src="../js/bookmark.js"></script>
+<script>
+    initBookmarks();
+</script>
+<script type="text/javascript" src="../js/quotes.js"></script>
+</html>
